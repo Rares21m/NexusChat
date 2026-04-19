@@ -1,0 +1,124 @@
+{
+  "articles": [
+    {
+      "id": "kb-001",
+      "title": "Troubleshooting Slow Internet Connection",
+      "category": "network_issue",
+      "content": "If you're experiencing slow internet speeds, try these steps: 1) Restart your router by unplugging it for 30 seconds. 2) Check if other devices on the same network have issues. 3) Run a speed test at speedtest.net to measure actual speeds. 4) Move closer to the router if using WiFi. 5) Check for firmware updates on your router. 6) Reduce the number of connected devices. 7) Switch from 2.4GHz to 5GHz WiFi band for faster speeds at shorter range. If the issue persists, there might be network congestion in your area or a service outage."
+    },
+    {
+      "id": "kb-002",
+      "title": "Understanding 5G vs 4G LTE",
+      "category": "network_issue",
+      "content": "5G is the fifth generation of mobile networks, offering speeds up to 10Gbps (compared to 4G LTE's 100Mbps-1Gbps). 5G provides ultra-low latency (1ms vs 30-50ms for 4G), making it ideal for real-time applications like gaming and video calls. There are three types of 5G: mmWave (fastest, short range), Sub-6GHz (balanced), and Low-band (wide coverage, moderate speeds). Your device must support 5G, and you need to be in a 5G coverage area. 4G LTE remains reliable and widely available for most everyday tasks."
+    },
+    {
+      "id": "kb-003",
+      "title": "WiFi Optimization Guide",
+      "category": "network_issue",
+      "content": "To optimize your WiFi: 1) Place the router in a central, elevated location away from walls and metal objects. 2) Use the 5GHz band for speed or 2.4GHz for range. 3) Change the WiFi channel to avoid interference (use apps like WiFi Analyzer). 4) Update router firmware regularly. 5) Use WiFi mesh systems for large homes. 6) Enable WPA3 security for better protection. 7) Consider WiFi 6 (802.11ax) routers for better performance with many devices. 8) Use ethernet cables for stationary devices that need consistent speeds."
+    },
+    {
+      "id": "kb-004",
+      "title": "No Network Signal Troubleshooting",
+      "category": "network_issue",
+      "content": "If you have no signal: 1) Toggle Airplane mode on and off. 2) Restart your device. 3) Remove and reinsert the SIM card. 4) Check if there's a known outage in your area via the provider's status page. 5) Manually select the network operator in Settings > Network. 6) Ensure your SIM is activated and account is in good standing. 7) Test with another SIM card to rule out device issues. 8) Reset network settings (Settings > General > Reset > Reset Network Settings on iPhone)."
+    },
+    {
+      "id": "kb-005",
+      "title": "Understanding Your Bill",
+      "category": "billing",
+      "content": "Your monthly bill includes: Base subscription fee, any additional data/minutes used beyond your plan, one-time charges (device purchases, activation fees), taxes and regulatory fees. To view a detailed breakdown, log into your account online or via the app. Bills are generated on a monthly billing cycle. If you notice unexpected charges, check for: premium SMS services, international calls, roaming charges, or app subscriptions billed through your carrier."
+    },
+    {
+      "id": "kb-006",
+      "title": "Payment Methods and Options",
+      "category": "billing",
+      "content": "Available payment methods include: Credit/debit card, direct debit (automatic monthly payment), bank transfer, online payment portal, mobile app payment, and in-store payment. To set up auto-pay, go to Account Settings > Payment > Auto-Pay. You can also set up payment reminders via email or SMS. If you're having financial difficulties, contact support to discuss payment plans or extensions."
+    },
+    {
+      "id": "kb-007",
+      "title": "Data Plans Comparison",
+      "category": "plan_info",
+      "content": "Plans are typically structured as: Basic (5-10GB data, limited minutes), Standard (20-50GB data, unlimited calls), Premium (100GB+ or unlimited data, priority speeds, international benefits), and Family Plans (shared data pools for multiple lines with discounts). Business plans offer dedicated support, static IPs, and SLA guarantees. When choosing a plan, consider: daily data usage (streaming uses ~3GB/hour in HD), number of devices, speed requirements, and whether you need international features."
+    },
+    {
+      "id": "kb-008",
+      "title": "How to Upgrade or Downgrade Your Plan",
+      "category": "plan_info",
+      "content": "To change your plan: 1) Log into your account online or via the app. 2) Navigate to 'My Plan' or 'Subscription'. 3) Browse available plans. 4) Select your desired plan and confirm. Changes typically take effect at the start of your next billing cycle. Upgrading may take effect immediately. Note: some plans have minimum contract periods. Early termination may incur fees. You can also call customer support or visit a store to change your plan."
+    },
+    {
+      "id": "kb-009",
+      "title": "International Roaming Guide",
+      "category": "roaming",
+      "content": "When traveling internationally: 1) Check if your destination is covered under your plan's roaming zone. 2) In the EU/EEA, roaming is included at domestic rates (Roam Like At Home regulation). 3) Outside EU, roaming charges apply. Consider a travel data package. 4) Enable roaming in Settings before departure. 5) Download offline maps and content before traveling. 6) Use WiFi when available to reduce data charges. 7) Set a usage alert or cap to prevent bill shock. 8) WiFi calling can help you make calls over WiFi at home rates."
+    },
+    {
+      "id": "kb-010",
+      "title": "Roaming Data Packages",
+      "category": "roaming",
+      "content": "Travel data packages offer fixed amounts of data at discounted rates for specific regions: Europe Zone (usually included), Americas Zone, Asia-Pacific Zone, and World Zone. Packages range from daily passes (500MB-1GB) to weekly/monthly packages. Prices vary by zone and data amount. To activate, text a keyword, use the app, or call customer service before traveling. Unused data from travel packages typically doesn't roll over."
+    },
+    {
+      "id": "kb-011",
+      "title": "SIM Card and eSIM Setup",
+      "category": "device_setup",
+      "content": "Physical SIM: Insert the nano-SIM into the SIM tray (use the SIM eject tool). The device should recognize it automatically. eSIM: Go to Settings > Cellular > Add eSIM. Scan the QR code provided by your carrier or enter the activation details manually. Benefits of eSIM: no physical card needed, supports dual-SIM, easier to switch carriers, environmentally friendly. Most modern smartphones (iPhone XS and later, Samsung Galaxy S20 and later, Google Pixel 3a and later) support eSIM."
+    },
+    {
+      "id": "kb-012",
+      "title": "APN Configuration Guide",
+      "category": "device_setup",
+      "content": "APN (Access Point Name) settings connect your device to the mobile data network. Usually configured automatically. To set manually: Android: Settings > Network > Mobile Network > Access Point Names > Add APN. iPhone: Settings > Cellular > Cellular Data Network. Required fields: APN name, APN address, Username (if required), Password (if required), MCC, MNC. Contact your carrier for the correct APN values. Incorrect APN settings can prevent mobile data from working."
+    },
+    {
+      "id": "kb-013",
+      "title": "Router Setup and Configuration",
+      "category": "device_setup",
+      "content": "To set up your router: 1) Connect it to the modem/ONT via ethernet cable. 2) Power on and wait for indicator lights. 3) Connect to the default WiFi (credentials on the router label). 4) Open a browser and go to the router's admin page (usually 192.168.1.1 or 192.168.0.1). 5) Complete the setup wizard. 6) Change the default admin password. 7) Set a strong WiFi password with WPA3. 8) Update firmware. 9) Configure DNS (consider using 1.1.1.1 or 8.8.8.8 for faster resolution)."
+    },
+    {
+      "id": "kb-014",
+      "title": "IoT and Smart Home Connectivity",
+      "category": "iot",
+      "content": "IoT (Internet of Things) devices connect everyday objects to the internet. Common categories: smart home (lights, thermostats, cameras), wearables (smartwatches, fitness trackers), industrial (sensors, fleet tracking), and smart city (traffic, environmental monitoring). Connectivity options: WiFi (high bandwidth, short range), Bluetooth/BLE (very short range, low power), NB-IoT (long range, low power, cellular), LTE-M (mobile IoT with roaming), and LoRa (long range, community networks). Choose based on data needs, power availability, and range requirements."
+    },
+    {
+      "id": "kb-015",
+      "title": "M2M and IoT SIM Solutions",
+      "category": "iot",
+      "content": "M2M (Machine-to-Machine) SIMs are designed for IoT devices: they're more durable, support remote provisioning, and work across multiple networks. Features include: multi-network access (automatic failover), global coverage, remote SIM management via portal, flexible data pooling across devices, and fixed IP addresses for security. Use cases: smart meters, vehicle tracking, vending machines, environmental sensors, and industrial automation. IoT SIM management platforms allow bulk provisioning, usage monitoring, and automated alerts."
+    },
+    {
+      "id": "kb-016",
+      "title": "Network Security Best Practices",
+      "category": "general",
+      "content": "Protect your network and devices: 1) Use WPA3 encryption on WiFi. 2) Change default router passwords. 3) Enable two-factor authentication on accounts. 4) Keep firmware and software updated. 5) Use a VPN on public WiFi. 6) Monitor connected devices regularly. 7) Set up a guest network for visitors. 8) Disable WPS (WiFi Protected Setup) as it has known vulnerabilities. 9) Use strong, unique passwords. 10) Be cautious of phishing emails and suspicious links."
+    },
+    {
+      "id": "kb-017",
+      "title": "Number Porting Process",
+      "category": "device_setup",
+      "content": "To keep your phone number when switching carriers: 1) Don't cancel your current service first. 2) Request a PAC (Porting Authorization Code) from your current provider. 3) Give the PAC to your new provider when activating service. 4) Porting typically takes 1-3 business days. 5) Your old service will be automatically cancelled once porting completes. 6) During porting, you may experience brief service interruptions. 7) Ensure your account is in good standing and any device payment plans are settled."
+    },
+    {
+      "id": "kb-018",
+      "title": "Understanding Network Technologies",
+      "category": "network_issue",
+      "content": "Mobile network generations: 2G (GSM) - voice and SMS, up to 0.3Mbps. 3G (UMTS/HSPA) - mobile internet, up to 42Mbps. 4G (LTE/LTE-A) - streaming and apps, up to 1Gbps. 5G (NR) - IoT 6E for faster WiFi), reduce interference, and support more simultaneous connections. Each generation builds on the last, with older generations gradually being phased out."
+    },
+    {
+      "id": "kb-019",
+      "title": "Business Connectivity Solutions",
+      "category": "plan_info",
+      "content": "Business solutions include: Dedicated internet lines (fiber/leased lines) with SLA guarantees, SD-WAN for multi-site networking, cloud connectivity (direct peering with AWS/Azure/GCP), unified communications (VoIP, video conferencing), managed WiFi solutions, mobile device management (MDM), and business-grade security (firewall, DDoS protection). Enterprise plans offer priority support, dedicated account managers, and customizable packages based on business size and needs."
+    },
+    {
+      "id": "kb-020",
+      "title": "Edge Computing and 5G Applications",
+      "category": "iot",
+      "content": "Edge computing processes data closer to where it's generated, reducing latency. Combined with 5G, it enables: autonomous vehicles (real-time decision making), augmented reality (AR/VR rendering at the edge), smart factories (real-time quality control), remote healthcare (robotic surgery), and smart cities (traffic management). Mobile Edge Computing (MEC) platforms allow developers to deploy applications at network edge locations, ensuring sub-10ms latency for critical applications."
+    }
+  ]
+}
